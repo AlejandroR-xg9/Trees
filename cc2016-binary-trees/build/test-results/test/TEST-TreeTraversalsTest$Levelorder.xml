@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Level-order traversal" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-03-12T01:14:51.872Z" hostname="ALEJANDRO" time="0.006">
+  <properties/>
+  <testcase name="Tree A: 1 2 3 4 5 6 7" classname="TreeTraversalsTest$Levelorder" time="0.003"/>
+  <testcase name="Tree B: 10 5 3 8 4" classname="TreeTraversalsTest$Levelorder" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
